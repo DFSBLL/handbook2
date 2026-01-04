@@ -93,7 +93,11 @@ repo_url: https://github.com/Andre601/mkdocs-template
 # |                                                                                                        |
 # +--------------------------------------------------------------------------------------------------------+
 nav:
-  - Welcome: index.md
+  - Home: index.md
+  - Preface: index.md
+  - Standard 1:Fiduciary Governance: fiduciary-governance.md 
+  - Standard 2:Regulatory Compliance: regulatory-compliance.md 
+                        
 
 # +--------------------------------------------------------------------------------------------------------+
 # |                                                                                                        |
